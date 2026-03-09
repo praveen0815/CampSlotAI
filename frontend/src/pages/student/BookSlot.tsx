@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { useSearchParams } from 'react-router-dom';
-import { Calendar, Clock, Check, MapPin, Trophy, ChevronRight, Sun, Sunset } from 'lucide-react';
+import { Calendar, Clock, Check, MapPin, ChevronRight, Sun, Sunset } from 'lucide-react';
 import { useSportsStore } from '../../stores/sportsStore';
 import { useSlotsStore } from '../../stores/slotsStore';
 import { useBookingsStore } from '../../stores/bookingsStore';

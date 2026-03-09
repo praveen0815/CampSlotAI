@@ -1,4 +1,4 @@
-import { useState, useEffect } from 'react';
+import { useState } from 'react';
 import { Trophy, Plus, Calendar, Users, MapPin, Edit2, Trash2, Eye } from 'lucide-react';
 
 interface Tournament {

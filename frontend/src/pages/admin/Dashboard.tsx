@@ -1,5 +1,5 @@
 import { useEffect } from 'react';
-import { Trophy, MapPin, Calendar, Clock, TrendingUp, Users } from 'lucide-react';
+import { Trophy, MapPin, Calendar, Clock, TrendingUp } from 'lucide-react';
 import { useSportsStore } from '../../stores/sportsStore';
 import { useVenuesStore } from '../../stores/venuesStore';
 import { useSlotsStore } from '../../stores/slotsStore';

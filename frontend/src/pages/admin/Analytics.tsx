@@ -1,12 +1,12 @@
-import { useEffect, useState } from 'react';
+import { useEffect } from 'react';
 import { BarChart3, TrendingUp, Users, Calendar, Trophy, Clock, ArrowUpRight, ArrowDownRight } from 'lucide-react';
 import { useSportsStore } from '../../stores/sportsStore';
 import { useVenuesStore } from '../../stores/venuesStore';
 import { useBookingsStore } from '../../stores/bookingsStore';
 
 export default function Analytics() {
-  const { sports, fetchSports } = useSportsStore();
-  const { venues, fetchVenues } = useVenuesStore();
+  const { fetchSports } = useSportsStore();
+  const { fetchVenues } = useVenuesStore();
   const { stats, fetchBookingStats } = useBookingsStore();
 
   useEffect(() => {

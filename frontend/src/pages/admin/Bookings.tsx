@@ -6,7 +6,7 @@ import { format } from 'date-fns';
 import toast from 'react-hot-toast';
 
 export default function AdminBookings() {
-  const { bookings, fetchBookings, cancelBooking, isLoading } = useBookingsStore();
+  const { bookings, fetchBookings, cancelBooking } = useBookingsStore();
   const [searchQuery, setSearchQuery] = useState('');
   const [statusFilter, setStatusFilter] = useState<string>('');
   const [selectedBooking, setSelectedBooking] = useState<Booking | null>(null);
