@@ -127,7 +127,7 @@ export default function SlotManagement() {
     e.preventDefault();
     try {
       if (editingSlot) {
-        await updateSlot(editingSlot._id, formData);
+        await updateSlot(editingSlot._id, formData as unknown as Partial<Slot>);
         toast.success('Slot updated successfully');
       } else {
         await createSlot({

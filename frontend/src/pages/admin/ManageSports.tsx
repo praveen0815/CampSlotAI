@@ -60,10 +60,10 @@ export default function ManageSports() {
     e.preventDefault();
     try {
       if (editingSport) {
-        await updateSport(editingSport._id, formData);
+        await updateSport(editingSport._id, formData as unknown as Partial<Sport>);
         toast.success('Sport updated successfully');
       } else {
-        await createSport(formData);
+        await createSport(formData as unknown as Partial<Sport>);
         toast.success('Sport created successfully');
       }
       setIsModalOpen(false);
